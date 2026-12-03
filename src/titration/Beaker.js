@@ -80,7 +80,7 @@ class Beaker extends MultiFillableObject {
       const titrantConcentration = 
         ((titrantType.molarConcentration * amountOfTitrant )
         - (titrandType.molarConcentration * amountOfTitrand)) / 
-        (amountOfTitrand + amountOfTitrant);
+        this.getCurrentLevel();
         
       titrandConcentration = SOLUBILITY_CONSTANTS[solubilityConstantKey] / titrantConcentration;
     }
@@ -89,7 +89,7 @@ class Beaker extends MultiFillableObject {
       titrandConcentration = 
         ((titrandType.molarConcentration * amountOfTitrand)
         - (titrantType.molarConcentration * amountOfTitrant)) / 
-        (amountOfTitrand + amountOfTitrant);
+        this.getCurrentLevel();
     }
     
     // Calculate pTitrand with formula: pTitrand = log([titrand])
