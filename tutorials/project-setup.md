@@ -23,7 +23,8 @@ cd chemistry-for-all
 npm install
 ```
 
-## Running Tests
+## How to?
+### Run Tests
 To run the project's unit testing suite run the following command in the 
 project directory:
 ```bash
@@ -36,14 +37,14 @@ with the path to the test file:
 npm test ./Path/To/Tests/Example.test.js
 ```
 
-## Generating Docs
+### Generate Docs
 To update the documentation files run the following command in the project
 directory:
 ```bash
 npm run docs
 ```
 
-## Testing Website Locally
+### Run Website Locally
 To run the website locally for testing run the following command in the project
 directory:
 ```bash

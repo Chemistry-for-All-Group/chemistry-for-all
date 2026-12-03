@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title> Testing</title>
+
+  <script src="https://cdn.jsdelivr.net/gh/google/code-prettify@master/loader/run_prettify.js"></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  <script src="./build/entry.js"></script>
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+  <!--[if lt IE 9]>
+    <script src="//html5shiv.googlecode.com/svn/trunk/html5.js"></script>
+  <![endif]-->
+  <link href="https://fonts.googleapis.com/css?family=Roboto:100,400,700|Inconsolata,700" rel="stylesheet">
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.6.3/css/all.css" integrity="sha384-UHRtZLI+pbxtHCWp1t77Bi1L4ZtiqrqD80Kn4Z8NTSRyMA2Fd33n5dQ8lWUE00s/" crossorigin="anonymous">
+  <link type="text/css" rel="stylesheet" href="https://jmblog.github.io/color-themes-for-google-code-prettify/themes/tomorrow-night.min.css">
+  <link type="text/css" rel="stylesheet" href="styles/app.min.css">
+  <link type="text/css" rel="stylesheet" href="styles/iframe.css">
+  <link type="text/css" rel="stylesheet" href="">
+  <script async defer src="https://buttons.github.io/buttons.js"></script>
+
+  
+</head>
+
+
+
+<body class="layout">
+    <div id="stickyNavbarOverlay"></div>
+    
+
+<div class="top-nav">
+    <div class="inner">
+        <a id="hamburger" role="button" class="navbar-burger" aria-label="menu" aria-expanded="false">
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+        </a>
+        <div class="logo">
+            
+             
+                <a href="index.html">
+                    <h1 class="navbar-item">Chemistry for All</h1>
+                </a>
+            
+        </div>
+        <div class="menu">
+            
+            <div class="navigation">
+                <a
+                    href="index.html"
+                    class="link"
+                >
+                    Documentation
+                </a>
+                
+                <div class="dropdown is-hoverable is-right">
+                    <a class="dropdown-trigger link">
+                        Tutorials
+                        <i class="fas fa-chevron-down fa-xs"></i>
+                    </a>
+                    <div class="dropdown-menu">
+                        <div class="dropdown-content">
+                        
+                            <a class="dropdown-item" href="tutorial-project-setup.html">
+                                Project Setup
+                            </a>
+                        
+                            <a class="dropdown-item" href="tutorial-directory-map.html">
+                                Directory Map
+                            </a>
+                        
+                            <a class="dropdown-item" href="tutorial-testing.html">
+                                Testing
+                            </a>
+                        
+                            <a class="dropdown-item" href="tutorial-documentation.html">
+                                Documentation
+                            </a>
+                        
+                            <a class="dropdown-item" href="tutorial-deployment.html">
+                                Deployment
+                            </a>
+                        
+                        </div>
+                    </div>
+                </div>
+                
+                 
+                    
+                        <a
+                            class="link user-link "
+                            href="https://github.com/Chemistry-for-All-Group/chemistry-for-all"
+                        >
+                            GitHub
+                        </a>
+                    
+                        <a
+                            class="link user-link "
+                            href="https://chemistry-for-all-group.github.io/chemistry-for-all/"
+                        >
+                            Website
+                        </a>
+                    
+                
+                
+            </div>
+        </div>
+    </div>
+</div>
+    <div id="main">
+        <div
+            class="sidebar tutorials"
+            id="sidebarNav"
+        >
+            
+                <div class="search-wrapper">
+                    <input id="search" type="text" placeholder="Search docs..." class="input">
+                </div>
+            
+            <nav>
+                
+                    <div class="category"><h3>Tutorials</h3><ul><li><a href="tutorial-project-setup.html">Project Setup</a></li><li><a href="tutorial-directory-map.html">Directory Map</a></li><li><a href="tutorial-testing.html">Testing</a></li><li><a href="tutorial-documentation.html">Documentation</a></li><li><a href="tutorial-deployment.html">Deployment</a></li></ul></div>
+                
+            </nav>
+        </div>
+        <div class="core" id="main-content-wrapper">
+            <div class="content">
+                <header class="page-title">
+                    <p>Tutorial</p>
+                    <h1>Testing</h1>
+                </header>
+                <section>
+
+<article>
+    <p>This document covers the basics how to perform testing.</p>
+<h2>Automated Testing</h2>
+<p>Chemistry for All uses <a href="https://jestjs.io/">Jest</a> for JavaScript unit testing.
+Please refer to the <a href="https://jestjs.io/docs/getting-started">Jest documentation</a>
+for information on syntax and how to write tests.</p>
+<h3>Running Tests</h3>
+<p>To run the project's unit testing suite run the following command in the
+project directory:</p>
+<pre class="prettyprint source lang-bash"><code>npm test
+</code></pre>
+<p>To run a specific test suite run the following command and replace the path
+with the path to the test file:</p>
+<pre class="prettyprint source lang-bash"><code>npm test ./Path/To/Tests/Example.test.js
+</code></pre>
+<h3>CI Pipeline</h3>
+<p>Our project has a basic CI pipeline in the form of a GitHub Action, which is
+set up to automatically run the Jest testing suite whenever there is a push or
+pull request to main.</p>
+<h2>Manual Testing</h2>
+<p>To test the usability of the website we relied on manually testing it both for
+functionality of the frontend and for usability with screen readers.</p>
+<h3>Testing the website locally</h3>
+<p>To run the website locally for testing run the following command in the project
+directory:</p>
+<pre class="prettyprint source lang-bash"><code>npm run serve
+</code></pre>
+<h3>Screen Readers</h3>
+<p>To ensure website functionality with screen readers, it is important to test the
+website while using various screen readers to verify that things function as
+expected and are intuitive.</p>
+<p>The following is a list of screen readers for different operating systems along
+with links to their user guides. Please refer to each screen reader's links for
+more information on installation and usage.</p>
+<blockquote>
+<p><strong><em>NOTE:</em></strong> We used <em>NVDA</em> and <em>Orca</em> during our testing, since they are both free
+to use, but please feel free to try the other screen readers listed and research
+other available screen readers.</p>
+</blockquote>
+<h4>Windows</h4>
+<ul>
+<li><a href="https://www.nvaccess.org/">NVDA</a> (<a href="https://download.nvaccess.org/documentation/en/userGuide.html">NVDA User Guide</a>) <strong>[Free]</strong></li>
+<li><a href="https://vispero.com/jaws-screen-reader-software/">JAWS</a> (<a href="https://www.freedomscientific.com/training/jaws/">JAWS Training</a>) <strong>[Paid]</strong></li>
+</ul>
+<h4>Linux</h4>
+<ul>
+<li><a href="https://orca.gnome.org/">Orca</a> (<a href="https://gnome.pages.gitlab.gnome.org/orca/help/">Orca User Guide</a>) <strong>[Free]</strong></li>
+</ul>
+<h4>Mac</h4>
+<ul>
+<li><a href="https://support.apple.com/guide/voiceover/welcome/mac">VoiceOver</a> <strong>[Free]</strong></li>
+</ul>
+</article>
+
+</section>
+
+            </div>
+            
+            <footer class="footer">
+                <div class="content has-text-centered">
+                    <p>Documentation generated by <a href="https://github.com/jsdoc3/jsdoc">JSDoc 4.0.5</a></p>
+                    <p class="sidebar-created-by">
+                        <a href="https://github.com/SoftwareBrothers/better-docs" target="_blank">BetterDocs theme</a> provided with <i class="fas fa-heart"></i> by
+                        <a href="http://softwarebrothers.co" target="_blank">SoftwareBrothers - JavaScript Development Agency</a>
+                    </p>
+                </div>
+            </footer>
+            
+        </div>
+        <div id="side-nav" class="side-nav">
+        </div>
+    </div>
+<script src="scripts/app.min.js"></script>
+<script>PR.prettyPrint();</script>
+<script src="scripts/linenumber.js"> </script>
+
+<script src="scripts/search.js"> </script>
+
+
+</body>
+</html>

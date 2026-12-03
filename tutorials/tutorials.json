@@ -1,5 +1,17 @@
 {
   "project-setup": {
     "title": "Project Setup"
+  },
+  "directory-map": {
+    "title": "Directory Map"
+  },
+  "testing": {
+    "title": "Testing"
+  },
+  "documentation": {
+    "title": "Documentation"
+  },
+  "deployment": {
+    "title": "Deployment"
   }
 }
